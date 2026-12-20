@@ -7,7 +7,10 @@ import {
   AiFillGithub,
   AiFillYoutube,
   AiFillBehanceSquare,
+  AiFillInstagram,
 } from "react-icons/ai";
+import { FaRedditAlien, FaStackOverflow, FaXTwitter } from "react-icons/fa6";
+import { SiLeetcode } from "react-icons/si";
 
 import HeadPages from "../components/HeadPages";
 import Header from "../components/Header";
@@ -26,6 +29,16 @@ const CONTACT_LINKS = [
     icon: AiFillGithub,
   },
   {
+    name: "Instagram",
+    href: "https://www.instagram.com/pedrolopes.tech",
+    icon: AiFillInstagram,
+  },
+  {
+    name: "X",
+    href: "https://x.com/pedro_eng_soft",
+    icon: FaXTwitter,
+  },
+  {
     name: "YouTube",
     href: "https://www.youtube.com/channel/UCEnWEeD27gzyliBYhRkcnzQ",
     icon: AiFillYoutube,
@@ -34,6 +47,21 @@ const CONTACT_LINKS = [
     name: "Behance",
     href: "https://www.behance.net/pedrohenrique139",
     icon: AiFillBehanceSquare,
+  },
+  {
+    name: "Stack Overflow",
+    href: "https://stackoverflow.com/users/14381776/pedro-lopes",
+    icon: FaStackOverflow,
+  },
+  {
+    name: "LeetCode",
+    href: "https://leetcode.com/u/pedrolopes-tech/",
+    icon: SiLeetcode,
+  },
+  {
+    name: "Reddit",
+    href: "https://www.reddit.com/user/lopes-22/",
+    icon: FaRedditAlien,
   },
 ];
 
@@ -80,7 +108,7 @@ const Contact = () => {
                   key={name}
                   href={href}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm text-ink-muted transition-colors hover:border-brand-to hover:text-ink"
                 >
                   <Icon size={18} />
